@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+.venv*/
+venv/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints & large model weights
+*.pt
+*.pth
+*.bin
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / staging / LaTeX artifacts & local reports
+submission_staging/
+report/
+*.pdf
+*.zip
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
